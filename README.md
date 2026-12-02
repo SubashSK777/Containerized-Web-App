@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=260&section=header&text=ContainerizedWebApp&fontSize=58&animation=fadeIn&fontColor=58a6ff&fontAlignY=38&desc=Lean%20Dockerized%20FastAPI%20Microservice%20with%20Health%20Checks&descAlignY=56&descAlign=50&descColor=8b949e" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=260&section=header&text=Containerized-Web-App&fontSize=58&animation=fadeIn&fontColor=58a6ff&fontAlignY=38&desc=Lean%20Dockerized%20FastAPI%20Microservice%20with%20Health%20Checks&descAlignY=56&descAlign=50&descColor=8b949e" width="100%" />
 
 [![Python](https://img.shields.io/badge/Python-3.12--slim-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115.0-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
@@ -18,7 +18,7 @@
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png" alt="Star-Struck" width="28" height="28" /> Why ContainerizedWebApp?
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png" alt="Star-Struck" width="28" height="28" /> Why Containerized-Web-App?
 
 In modern cloud-native environments, **"it works on my machine"** is an operational liability. Shipping Python web services without container isolation leads to mismatched runtimes, bloated images, slow CI builds, and silent failures behind load balancers.
 
@@ -27,7 +27,7 @@ Running uncontainerized services creates common DevOps bottlenecks:
 - ❌ **Slow Image Rebuilds** — Poorly ordered Dockerfiles reinstall all packages on every single line of code change.
 - ❌ **Blind Deployments** — Without a dedicated health check endpoint, orchestrators cannot verify if the service is actually ready for traffic.
 
-**ContainerizedWebApp** demonstrates clean containerization fundamentals: a lightweight `python:3.12-slim` FastAPI + Uvicorn service engineered with layer caching, `.dockerignore` hygiene, and a probe-ready `/health` endpoint.
+**Containerized-Web-App** demonstrates clean containerization fundamentals: a lightweight `python:3.12-slim` FastAPI + Uvicorn service engineered with layer caching, `.dockerignore` hygiene, and a probe-ready `/health` endpoint.
 
 <br/>
 
@@ -72,7 +72,7 @@ Client / Load Balancer / Probe
 <table width="100%">
 <tr>
 <th width="50%" align="center">❌ Naive Dockerfile</th>
-<th width="50%" align="center">✅ ContainerizedWebApp Dockerfile</th>
+<th width="50%" align="center">✅ Containerized-Web-App Dockerfile</th>
 </tr>
 <tr>
 <td>
@@ -115,7 +115,7 @@ CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/File%20Folder.png" width="28"/> Project Structure
 
 ```
-ContainerizedWebApp/
+Containerized-Web-App/
 │
 ├── app.py             # 🚀 FastAPI application with root & health check endpoints
 ├── Dockerfile         # 🐳 Slim Python 3.12 container with optimized layer caching
@@ -137,8 +137,8 @@ ContainerizedWebApp/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/SubashSK777/ContainerizedWebApp.git
-cd ContainerizedWebApp
+git clone https://github.com/SubashSK777/Containerized-Web-App.git
+cd Containerized-Web-App
 
 # 2. Build the container image
 docker build -t containerized-web-app:latest .
@@ -157,8 +157,8 @@ The service is now live at `http://localhost:8000` with interactive Swagger docu
 
 ```bash
 # 1. Clone and enter directory
-git clone https://github.com/SubashSK777/ContainerizedWebApp.git
-cd ContainerizedWebApp
+git clone https://github.com/SubashSK777/Containerized-Web-App.git
+cd Containerized-Web-App
 
 # 2. Create and activate virtual environment
 python -m venv .venv
